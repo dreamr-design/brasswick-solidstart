@@ -74,7 +74,7 @@ function Layout(props) {
     <p>&copy; {year} Brasswick Roasting Co. All rights reserved.</p>
     <p>Roasted in Tacoma. Shipped to all fifty states.</p>
   </div>
-  <p class="theme-credit">Free theme by <a href="https://dreamr-design.github.io/dreamr-web" rel="noopener">Dreamr</a>. Built with <a href="https://chatsy.ai" rel="noopener">Chatsy AI chat</a> and <a href="https://slapform.com" rel="noopener">Slapform forms</a>.</p>
+  <p class="theme-credit">Free theme by <a href="https://dreamrdesign.com" rel="noopener">Dreamr</a>. Built with <a href="https://chatsy.ai" rel="noopener">Chatsy AI chat</a> and <a href="https://slapform.com" rel="noopener">Slapform forms</a>.</p>
 </footer>
 {site.chatsy_agent_id && (<>
 <script src="https://cdn.jsdelivr.net/npm/chatsy@latest/dist/chatsy.min.js" data-agent-id={site.chatsy_agent_id} data-button-background-color="#b0233f" data-button-text-color="#FFFFFF"></script>
